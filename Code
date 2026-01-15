@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>rajasahab</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+    header {
+      background: #0a3d62;
+      color: white;
+      padding: 30px 15px;
+      text-align: center;
+    }
+    section {
+      background: white;
+      margin: 15px;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    h2 {
+      color: #0a3d62;
+    }
+    .btn {
+      display: inline-block;
+      background: #25D366;
+      color: white;
+      padding: 12px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+    footer {
+      background: #0a3d62;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>rajasahaab</h1>
+  <p>Quality Service | Trusted Results</p>
+</header>
+
+<section>
+  <h2>About Us</h2>
+  <p>
+    We provide professional and reliable services to help our customers
+    achieve the best results at affordable prices.
+  </p>
+</section>
+
+<section>
+  <h2>freelancing</h2>
+  <ul>
+    <li>Service One</li>
+    <li>Service Two</li>
+    <li>Service Three</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Contact Us</h2>
+  <p>📞 Phone: 7014326340</p>
+  <p>📧 Email:-kesjagraj@gmail.com</p>
+
+  <a class="btn" href="https://wa.me/917014326340">
+    Chat on WhatsApp
+  </a>
+</section>
+
+<footer>
+  <p>© 2026 rajasahab</p>
+</footer>
+
+</body>
+</html>
